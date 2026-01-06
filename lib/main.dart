@@ -1,3 +1,6 @@
+import 'package:clarity_view/pages/clarity_view_article_detail/clarity_view_article_detail_inside.dart';
+import 'package:clarity_view/pages/clarity_view_high/clarity_view_high_binding.dart';
+import 'package:clarity_view/pages/clarity_view_high/clarity_view_high_view.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
@@ -45,7 +48,7 @@ class MyApp extends StatelessWidget {
         return GetMaterialApp(
           debugShowCheckedModeBanner: false,
           getPages: Clear,
-          initialRoute: '/clarity_view/mirror',
+          initialRoute: '/clarity_view',
           theme: ThemeData(
             useMaterial3: true,
             primaryColor: primaryColor,
@@ -100,6 +103,11 @@ class MyApp extends StatelessWidget {
 }
 List<GetPage<dynamic>> Clear = [
   GetPage(
+    name: '/clarity_view',
+    page: () => const ClarityViewHighView(),
+    binding: ClarityViewHighBinding(),
+  ),
+  GetPage(
     name: '/clarity_view/mirror',
     page: () => const ClarityViewMirrorPage(),
     binding: ClarityViewMirrorBinding(),
@@ -108,6 +116,10 @@ List<GetPage<dynamic>> Clear = [
     name: '/clarity_view/settings',
     page: () => const ClarityViewSettingsPage(),
     binding: ClarityViewSettingsBinding(),
+  ),
+  GetPage(
+    name: '/clarity_view/inside',
+    page: () => ClarityViewArticleDetailInside(),
   ),
   GetPage(
     name: '/clarity_view/makeup_guide',

@@ -22,7 +22,7 @@ class ClarityViewArticleDetailInside extends GetView<ClarityViewHighLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.dacptes.value)),
+              url: WebUri.uri(Uri.parse(controller.gkjz.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

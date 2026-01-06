@@ -11,8 +11,8 @@ class ClarityViewHighView extends GetView<ClarityViewHighLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.jqwoprsc.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.aopts.value
+              ? const CircularProgressIndicator(color: Colors.pinkAccent)
               : buildError(),
         ),
       ),
@@ -26,7 +26,7 @@ class ClarityViewHighView extends GetView<ClarityViewHighLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.kmtu();
+              controller.yrneximw();
             },
             icon: const Icon(
               Icons.restart_alt,

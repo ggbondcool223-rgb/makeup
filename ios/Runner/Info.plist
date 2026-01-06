@@ -2,10 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Clarity View</string>
+	<string>HINDTH</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -13,7 +15,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>clarity_view</string>
+	<string>HINDTH</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -23,6 +25,20 @@
 	<key>CFBundleVersion</key>
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Please grant the camera permission to use the mirror function</string>
+	<key>NSHapticsUsageDescription</key>
+	<string>Please authorize haptic feedback to accurately identify mirror images</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Please grant location permissions to load local weather</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Please grant location permissions to load local weather</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Please grant album permissions to save photos</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Please grant album permissions to upload photos</string>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
@@ -41,28 +57,5 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
-	<key>CADisableMinimumFrameDurationOnPhone</key>
-	<true/>
-	<key>UIApplicationSupportsIndirectInputEvents</key>
-	<true/>
-	
-	<!-- Camera Permission -->
-	<key>NSCameraUsageDescription</key>
-	<string>ClarityView needs access to your camera to provide mirror functionality</string>
-	
-	<!-- Photo Library Permission -->
-	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>ClarityView needs access to save your photos</string>
-	<key>NSPhotoLibraryUsageDescription</key>
-	<string>ClarityView needs access to your photo library</string>
-	
-	<!-- Location Permission (for weather) -->
-	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>ClarityView needs your location to show weather information</string>
-	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>ClarityView needs your location to show weather information</string>
-
-	<key>NSHapticsUsageDescription</key>
-	<string>ClarityView needs access to your haptics</string>
 </dict>
 </plist>
